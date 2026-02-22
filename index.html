@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horoscope App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Daily Horoscope ✨</h1>
+            <p class="subtitle">Discover your cosmic destiny</p>
+        </header>
+
+        <div class="zodiac-selector">
+            <label for="zodiacSelect">Select Your Zodiac Sign:</label>
+            <select id="zodiacSelect">
+                <option value="">-- Choose Your Sign --</option>
+                <option value="aries">♈ Aries (Mar 21 - Apr 19)</option>
+                <option value="taurus">♉ Taurus (Apr 20 - May 20)</option>
+                <option value="gemini">♊ Gemini (May 21 - Jun 20)</option>
+                <option value="cancer">♋ Cancer (Jun 21 - Jul 22)</option>
+                <option value="leo">♌ Leo (Jul 23 - Aug 22)</option>
+                <option value="virgo">♍ Virgo (Aug 23 - Sep 22)</option>
+                <option value="libra">♎ Libra (Sep 23 - Oct 22)</option>
+                <option value="scorpio">♏ Scorpio (Oct 23 - Nov 21)</option>
+                <option value="sagittarius">♐ Sagittarius (Nov 22 - Dec 21)</option>
+                <option value="capricorn">♑ Capricorn (Dec 22 - Jan 19)</option>
+                <option value="aquarius">♒ Aquarius (Jan 20 - Feb 18)</option>
+                <option value="pisces">♓ Pisces (Feb 19 - Mar 20)</option>
+            </select>
+        </div>
+
+        <div id="horoscopeResult" class="horoscope-result hidden">
+            <div class="horoscope-card">
+                <h2 id="zodiacTitle"></h2>
+                <div class="horoscope-content">
+                    <div class="horoscope-section">
+                        <h3>Today's Horoscope</h3>
+                        <p id="horoscopeText"></p>
+                    </div>
+                    <div class="horoscope-stats">
+                        <div class="stat">
+                            <span class="stat-label">Love:</span>
+                            <div class="stat-bar">
+                                <div id="loveMeter" class="stat-fill"></div>
+                            </div>
+                            <span class="stat-value" id="loveValue"></span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Career:</span>
+                            <div class="stat-bar">
+                                <div id="careerMeter" class="stat-fill"></div>
+                            </div>
+                            <span class="stat-value" id="careerValue"></span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Health:</span>
+                            <div class="stat-bar">
+                                <div id="healthMeter" class="stat-fill"></div>
+                            </div>
+                            <span class="stat-value" id="healthValue"></span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Fortune:</span>
+                            <div class="stat-bar">
+                                <div id="fortuneMeter" class="stat-fill"></div>
+                            </div>
+                            <span class="stat-value" id="fortuneValue"></span>
+                        </div>
+                    </div>
+                    <div class="lucky-info">
+                        <p><strong>Lucky Color:</strong> <span id="luckyColor"></span></p>
+                        <p><strong>Lucky Number:</strong> <span id="luckyNumber"></span></p>
+                        <p><strong>Lucky Time:</strong> <span id="luckyTime"></span></p>
+                    </div>
+                </div>
+                <button id="newHoroscopeBtn">Get New Horoscope</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
